@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary archive extraction used only while collecting the UCI data
+data/student-performance.zip
+data/_uci_extract/
+
+# Local editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,357 @@
+{
+  "target": "G3 (final grade, 0-20)",
+  "classification_target": "Pass if G3 >= 10, otherwise fail",
+  "test_size": 0.2,
+  "random_state": 42,
+  "feature_columns": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences",
+    "G1",
+    "G2"
+  ],
+  "training_rows": 316,
+  "test_rows": 79,
+  "regression": {
+    "Linear Regression": {
+      "MAE": 1.5444684078577595,
+      "MSE": 4.594311687501946,
+      "RMSE": 2.1434345540514985,
+      "R2": 0.771241090442951
+    },
+    "Decision Tree": {
+      "MAE": 1.0761697291345385,
+      "MSE": 3.0520800634147376,
+      "RMSE": 1.7470203385807326,
+      "R2": 0.8480315323213976
+    },
+    "Random Forest": {
+      "MAE": 1.0626055731364275,
+      "MSE": 2.563841082287388,
+      "RMSE": 1.601199888298581,
+      "R2": 0.8723418152370667
+    }
+  },
+  "classification": {
+    "Logistic Regression": {
+      "Accuracy": 0.8607594936708861,
+      "Precision": 0.9565217391304348,
+      "Recall": 0.8301886792452831,
+      "F1": 0.8888888888888888,
+      "ConfusionMatrix": [
+        [
+          24,
+          2
+        ],
+        [
+          9,
+          44
+        ]
+      ],
+      "ClassificationReport": {
+        "Fail (<10)": {
+          "precision": 0.7272727272727273,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.8135593220338984,
+          "support": 26.0
+        },
+        "Pass (>=10)": {
+          "precision": 0.9565217391304348,
+          "recall": 0.8301886792452831,
+          "f1-score": 0.8888888888888888,
+          "support": 53.0
+        },
+        "accuracy": 0.8607594936708861,
+        "macro avg": {
+          "precision": 0.841897233201581,
+          "recall": 0.8766328011611031,
+          "f1-score": 0.8512241054613936,
+          "support": 79.0
+        },
+        "weighted avg": {
+          "precision": 0.8810726972532146,
+          "recall": 0.8607594936708861,
+          "f1-score": 0.8640968795442084,
+          "support": 79.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "Accuracy": 0.8481012658227848,
+      "Precision": 0.9767441860465116,
+      "Recall": 0.7924528301886793,
+      "F1": 0.875,
+      "ConfusionMatrix": [
+        [
+          25,
+          1
+        ],
+        [
+          11,
+          42
+        ]
+      ],
+      "ClassificationReport": {
+        "Fail (<10)": {
+          "precision": 0.6944444444444444,
+          "recall": 0.9615384615384616,
+          "f1-score": 0.8064516129032258,
+          "support": 26.0
+        },
+        "Pass (>=10)": {
+          "precision": 0.9767441860465116,
+          "recall": 0.7924528301886793,
+          "f1-score": 0.875,
+          "support": 53.0
+        },
+        "accuracy": 0.8481012658227848,
+        "macro avg": {
+          "precision": 0.835594315245478,
+          "recall": 0.8769956458635704,
+          "f1-score": 0.8407258064516129,
+          "support": 79.0
+        },
+        "weighted avg": {
+          "precision": 0.8838354103293755,
+          "recall": 0.8481012658227848,
+          "f1-score": 0.8524397713352388,
+          "support": 79.0
+        }
+      }
+    },
+    "Random Forest": {
+      "Accuracy": 0.8734177215189873,
+      "Precision": 0.9574468085106383,
+      "Recall": 0.8490566037735849,
+      "F1": 0.9,
+      "ConfusionMatrix": [
+        [
+          24,
+          2
+        ],
+        [
+          8,
+          45
+        ]
+      ],
+      "ClassificationReport": {
+        "Fail (<10)": {
+          "precision": 0.75,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.8275862068965517,
+          "support": 26.0
+        },
+        "Pass (>=10)": {
+          "precision": 0.9574468085106383,
+          "recall": 0.8490566037735849,
+          "f1-score": 0.9,
+          "support": 53.0
+        },
+        "accuracy": 0.8734177215189873,
+        "macro avg": {
+          "precision": 0.8537234042553192,
+          "recall": 0.886066763425254,
+          "f1-score": 0.8637931034482759,
+          "support": 79.0
+        },
+        "weighted avg": {
+          "precision": 0.8891731753299219,
+          "recall": 0.8734177215189873,
+          "f1-score": 0.8761676123963336,
+          "support": 79.0
+        }
+      }
+    }
+  },
+  "best_regressor": "Random Forest",
+  "best_classifier": "Random Forest",
+  "feature_importance": [
+    {
+      "feature": "G2",
+      "importance": 3.246485033236219,
+      "std": 0.36412056392949216
+    },
+    {
+      "feature": "absences",
+      "importance": 0.4677289259761573,
+      "std": 0.1053086269090399
+    },
+    {
+      "feature": "G1",
+      "importance": 0.20388388043332684,
+      "std": 0.03536774018166811
+    },
+    {
+      "feature": "age",
+      "importance": 0.04211610700890798,
+      "std": 0.022028448134650578
+    },
+    {
+      "feature": "Medu",
+      "importance": 0.013424279812135953,
+      "std": 0.006492803355924506
+    },
+    {
+      "feature": "activities",
+      "importance": 0.012242838934096981,
+      "std": 0.011289721929520056
+    },
+    {
+      "feature": "reason",
+      "importance": 0.011519492791842426,
+      "std": 0.008860070764159806
+    },
+    {
+      "feature": "failures",
+      "importance": 0.011371344643694511,
+      "std": 0.00831225585409343
+    },
+    {
+      "feature": "famrel",
+      "importance": 0.011016916356908676,
+      "std": 0.010321312148636694
+    },
+    {
+      "feature": "guardian",
+      "importance": 0.008963817937512589,
+      "std": 0.009174063739775553
+    },
+    {
+      "feature": "traveltime",
+      "importance": 0.007554410705914005,
+      "std": 0.005489372977981872
+    },
+    {
+      "feature": "paid",
+      "importance": 0.006094542185721252,
+      "std": 0.008862180603339896
+    },
+    {
+      "feature": "studytime",
+      "importance": 0.006043987760364411,
+      "std": 0.006366949420200791
+    },
+    {
+      "feature": "health",
+      "importance": 0.003666473067778971,
+      "std": 0.006394990221124855
+    },
+    {
+      "feature": "Mjob",
+      "importance": 0.0021366839545241176,
+      "std": 0.009705226016614239
+    },
+    {
+      "feature": "famsize",
+      "importance": 0.0016629997990759149,
+      "std": 0.0027283205343001803
+    },
+    {
+      "feature": "school",
+      "importance": 0.001281212326703011,
+      "std": 0.0008983167878466083
+    },
+    {
+      "feature": "romantic",
+      "importance": 0.0011890487911058734,
+      "std": 0.002414945528041858
+    },
+    {
+      "feature": "nursery",
+      "importance": 0.0009000590214990334,
+      "std": 0.002798579495160281
+    },
+    {
+      "feature": "Fedu",
+      "importance": 0.000850732117741985,
+      "std": 0.0030749057791249466
+    },
+    {
+      "feature": "higher",
+      "importance": 0.00031100562587917563,
+      "std": 0.00025220091037221544
+    },
+    {
+      "feature": "freetime",
+      "importance": -6.519887314968924e-05,
+      "std": 0.0023891099057498384
+    },
+    {
+      "feature": "Dalc",
+      "importance": -0.0004154087971334208,
+      "std": 0.0013599555249158809
+    },
+    {
+      "feature": "Fjob",
+      "importance": -0.000770720313441479,
+      "std": 0.004833650371010893
+    },
+    {
+      "feature": "schoolsup",
+      "importance": -0.001450465893108081,
+      "std": 0.0027130086787491804
+    },
+    {
+      "feature": "internet",
+      "importance": -0.0017367233021898243,
+      "std": 0.0026077880149811957
+    },
+    {
+      "feature": "address",
+      "importance": -0.0017399820423947832,
+      "std": 0.0007950848440893441
+    },
+    {
+      "feature": "Pstatus",
+      "importance": -0.0019451539582076016,
+      "std": 0.0011611013153189828
+    },
+    {
+      "feature": "sex",
+      "importance": -0.0029007507450939016,
+      "std": 0.002453577794410149
+    },
+    {
+      "feature": "goout",
+      "importance": -0.004459411208224222,
+      "std": 0.005483234820903902
+    },
+    {
+      "feature": "famsup",
+      "importance": -0.008188331951978914,
+      "std": 0.0032418483415512828
+    },
+    {
+      "feature": "Walc",
+      "importance": -0.01878779050298009,
+      "std": 0.007381755089312193
+    }
+  ]
+}

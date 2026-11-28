@@ -1,0 +1,31 @@
+{
+  "rows": 395,
+  "mean_final_grade": 10.415189873417722,
+  "median_final_grade": 11.0,
+  "pass_rate_percent": 67.08860759493672,
+  "grade_category_counts": {
+    "Fail (0-9)": 130,
+    "Pass (10-13)": 165,
+    "Good (14-16)": 76,
+    "Excellent (17-20)": 24
+  },
+  "final_grade_by_gender_mean": {
+    "F": 9.966346153846153,
+    "M": 10.914438502673796
+  },
+  "final_grade_by_school_mean": {
+    "GP": 10.489971346704872,
+    "MS": 9.847826086956522
+  },
+  "previous_grade_correlations_with_g3": {
+    "G2": 0.9048679892693002,
+    "G1": 0.8014679320174145
+  },
+  "study_time_mean_grade": {
+    "1": 10.047619047619047,
+    "2": 10.171717171717171,
+    "3": 11.4,
+    "4": 11.25925925925926
+  },
+  "absence_grade_spearman": 0.017730669122425113
+}
